@@ -11,7 +11,6 @@ public class Livelock {
     public static void main(String[] args) throws InterruptedException {
         Livelock livelock = new Livelock();
         new Thread(livelock::method1, "Первый").start();
-        Thread.sleep(1100);
         new Thread(livelock::method2, "Второй").start();
     }
 
@@ -29,6 +28,7 @@ public class Livelock {
                 System.out.println(Thread.currentThread().getName() + " Успешно захватил lock2");
             } else {
                 System.out.println(Thread.currentThread().getName() + " не удалось захватить lock2");
+                System.out.println(Thread.currentThread().getName() + " " + Thread.currentThread().getState());
                 lock1.unlock();
                 continue;
             }
@@ -53,6 +53,7 @@ public class Livelock {
                 System.out.println(Thread.currentThread().getName() + " Успешно захватил lock1");
             } else {
                 System.out.println(Thread.currentThread().getName() + " не удалось захватить lock1");
+                System.out.println(Thread.currentThread().getName() + " " + Thread.currentThread().getState());
                 lock2.unlock();
                 continue;
             }
