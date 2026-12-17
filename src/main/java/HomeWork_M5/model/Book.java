@@ -58,4 +58,9 @@ public class Book implements Serializable {
             return new Book(title, author, year);
         }
     }
+
+    @Override
+    public String toString() {
+        return title + ", " + author + ", " + year;
+    }
 }
