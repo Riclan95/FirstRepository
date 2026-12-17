@@ -13,7 +13,7 @@ public class PaymentCheckHandler extends OrderHandler {
     protected void process(Order order) {
         Stock.getProduct(order.getProduct(), order.getQuantity());
         System.out.println("Заказ оплачен");
-        order.getDiliveryStrategy().dilivery();
+        order.getDeliveryStrategy().dilivery();
     }
 
     @Override
