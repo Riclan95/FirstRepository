@@ -10,7 +10,7 @@ import HomeWork_M3.Builder_Decorator.Decorators.Bacon;
 import HomeWork_M3.Builder_Decorator.Decorators.BurgerDecorator;
 import HomeWork_M3.Builder_Decorator.Decorators.ExtraCheese;
 
-public class Mian {
+public class Main {
 
     public static void main(String[] args) {
         Order order = new Order();

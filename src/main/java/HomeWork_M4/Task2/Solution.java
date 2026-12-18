@@ -4,7 +4,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 public class Solution {
 
-    private static AtomicInteger atomicInteger = new AtomicInteger(1);
+    private static final AtomicInteger atomicInteger = new AtomicInteger(1);
 
     public static void main(String[] args) throws InterruptedException {
 

@@ -1,6 +1,6 @@
-package HomeWork_M3.Strategy_Chain.DiliveryStrategies;
+package HomeWork_M3.Strategy_Chain.DeliveryStrategies;
 
-public class PickUp implements DiliveryStrategy {
+public class PickUp implements DeliveryStrategy {
 
     @Override
     public void dilivery() {
