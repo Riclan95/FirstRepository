@@ -9,6 +9,8 @@ import HomeWork_M5.strategy.BubbleSort;
 import HomeWork_M5.strategy.QuickSort;
 import HomeWork_M5.strategy.SelectionSort;
 import HomeWork_M5.strategy.comparator.ComparatorByYear;
+import HomeWork_M5.strategy.sortDecorators.BaseSortDecorator;
+import HomeWork_M5.strategy.sortDecorators.EvenYearsDecorator;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -37,7 +39,8 @@ public class Test {
         }
         System.out.println("Sorted by year list:");
         Comparator<Book> comparator = new ComparatorByYear();
-        books = new BubbleSort(comparator).sort(books);
+        BaseSortDecorator sortDecorator = new EvenYearsDecorator(new BubbleSort(comparator));
+        books = sortDecorator.sort(books);
         for (Book book : books) {
             System.out.println(book);
         }

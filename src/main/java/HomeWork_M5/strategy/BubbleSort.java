@@ -25,9 +25,9 @@ public class BubbleSort implements SortStrategy {
         int size = sortedBooks.size();
         for (int i = 0; i < size - 1; i++) {
             for (int j = 1; j < size - i; j++) {
-                if (comparator.compare(sortedBooks.get(j-1), sortedBooks.get(j)) > 0) {
-                    Book temp = sortedBooks.get(j-1);
-                    sortedBooks.set(j-1, sortedBooks.get(j));
+                if (comparator.compare(sortedBooks.get(j - 1), sortedBooks.get(j)) > 0) {
+                    Book temp = sortedBooks.get(j - 1);
+                    sortedBooks.set(j - 1, sortedBooks.get(j));
                     sortedBooks.set(j, temp);
                 }
             }
