@@ -17,7 +17,7 @@ public class SelectionSort implements SortStrategy {
     @Override
     public List<Book> sort(List<Book> books) {
         if (books == null) {
-            throw new IllegalArgumentException("books must not be null");
+            throw new IllegalArgumentException("Список книг не может быть пустым");
         }
         List<Book> sortedBooks = new ArrayList<>();
         if (books.isEmpty()) {

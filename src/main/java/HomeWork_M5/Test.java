@@ -5,6 +5,8 @@ import HomeWork_M5.loader.FileWriter;
 import HomeWork_M5.loader.ManualInputLoader;
 import HomeWork_M5.loader.RandomLoader;
 import HomeWork_M5.model.Book;
+import HomeWork_M5.strategy.BubbleSort;
+import HomeWork_M5.strategy.QuickSort;
 import HomeWork_M5.strategy.SelectionSort;
 import HomeWork_M5.strategy.comparator.ComparatorByYear;
 
@@ -35,7 +37,7 @@ public class Test {
         }
         System.out.println("Sorted by year list:");
         Comparator<Book> comparator = new ComparatorByYear();
-        books = new SelectionSort(comparator).sort(books);
+        books = new BubbleSort(comparator).sort(books);
         for (Book book : books) {
             System.out.println(book);
         }
